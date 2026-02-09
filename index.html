@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sudireddy Asritha Chowdary | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(120deg, #89f7fe, #66a6ff);
+            color: #333;
+        }
+
+        /* NAVBAR */
+        nav {
+            position: sticky;
+            top: 0;
+            background: #003366;
+            padding: 12px 0;
+            z-index: 1000;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 40px;
+        }
+
+        h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        h3 {
+            margin-top: 30px;
+            color: #003366;
+        }
+
+        p {
+            font-size: 18px;
+            max-width: 900px;
+            margin: 10px auto;
+            line-height: 1.6;
+        }
+
+        .list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .list li {
+            background: white;
+            margin: 10px auto;
+            padding: 12px;
+            width: 75%;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        /* MOBILE */
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+            }
+
+            nav ul li {
+                margin: 8px 0;
+            }
+
+            .list li {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- HOME -->
+    <section id="home">
+        <h1>Hello, I'm Asritha 👋</h1>
+        <p>B.Tech CSE (AIML) | Aspiring ML & Software Engineer</p>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am Sudireddy Asritha Chowdary, currently pursuing B.Tech (3rd Year)
+            in Computer Science with specialization in Artificial Intelligence and
+            Machine Learning at SR University. I am passionate about building
+            intelligent, real-world solutions using AI and Reinforcement Learning.
+        </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <h2>Technical Skills</h2>
+        <ul class="list">
+            <li>Programming Languages: Python, Java</li>
+            <li>Web Technologies: HTML, CSS</li>
+            <li>Database: MySQL</li>
+            <li>AI/ML: Machine Learning, Reinforcement Learning</li>
+            <li>Libraries & Tools: NumPy, Pandas, Seaborn, Flask, Google Colab</li>
+        </ul>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <h3>Smart Traffic Signal Control System using Reinforcement Learning</h3>
+        <p>
+            Developed an intelligent traffic signal system that dynamically
+            adjusts signal timings based on real-time traffic density instead
+            of fixed timers.
+        </p>
+        <ul class="list">
+            <li>Real-time traffic-based signal prioritization</li>
+            <li>Sensor simulator for live vehicle counts</li>
+            <li>Flask backend controlling signal logic</li>
+            <li>Live dashboard for traffic and signal states</li>
+            <li>Low-cost, modular, scalable design</li>
+            <li>Future-ready for Multi-Agent Reinforcement Learning (MARL)</li>
+        </ul>
+
+        <h3>GridWorld Value Function & Policy Iteration (Reinforcement Learning)</h3>
+        <p>
+            Implemented value function calculation and policy iteration
+            using Bellman equations in GridWorld and warehouse environments.
+        </p>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>📞 6302848861</p>
+        <p>📧 ashishchowdary2004@gmail.com</p>
+        <p>📍 Bheemaram, HNK, Telangana</p>
+    </section>
+
+</body>
+</html>
